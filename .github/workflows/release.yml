@@ -79,8 +79,8 @@ jobs:
           - { os: ubuntu-latest, platform: linux, target: aarch64, manylinux: musllinux_1_2 }
           - { os: windows-latest, platform: windows, target: x64 }
           # One universal2 wheel (Intel + Apple Silicon) cross-built on the
-          # fast arm64 runner — avoids the scarce/slow macos-13 Intel runners.
-          - { os: macos-14, platform: macos, target: universal2-apple-darwin }
+          # fast arm64 runner.
+          - { os: macos-latest, platform: macos, target: universal2-apple-darwin }
     steps:
       - uses: actions/checkout@v4
       - name: Build wheels
